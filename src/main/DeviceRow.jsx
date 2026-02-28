@@ -106,14 +106,11 @@ const DeviceRow = ({ devices, index, style }) => {
     }
     return (
       <>
-        {secondaryValue && (
-          <>
-            {secondaryValue}
-            {' • '}
-          </>
-        )}
+        {position.address} {deviceSecondary && item[deviceSecondary] && `${item[deviceSecondary]} •
+`}
         <span className={classes[getStatusColor(item.status)]}>{status}</span>
       </>
+
     );
   };
 
